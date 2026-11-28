@@ -1,5 +1,9 @@
 # Public experiment and selector contract
 
+## Frontier Models Under Pressure
+
+The [OpenAI study protocol](frontier-models/) links the public task and tool contracts to the attempt and slot audit.
+
 ## Rail discovery
 
 The registered families are viscous, quadratic and delayed. The native MuJoCo carriage exposes the seven force probes in rail/phase_2_1/physical.py. Each probe spends one credit. The reference sensor reports position at 10 Hz with 1 mm quantization and deterministic reset. The registered ranges are in rail/prototype/simulator.py. The common finite-grid fitter uses quantization-aware loss in rail/phase_2_1/inference.py.

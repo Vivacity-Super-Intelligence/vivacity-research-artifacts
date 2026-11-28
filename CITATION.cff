@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: If you use this artifact, cite the versioned release.
 title: Vivacity Research Artifacts
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-11-29
 repository-code: https://github.com/Vivacity-Super-Intelligence/vivacity-research-artifacts
-doi: 10.5281/zenodo.24635049
+doi: 10.5281/zenodo.24635552
 type: software
 authors:
   - given-names: Tanish

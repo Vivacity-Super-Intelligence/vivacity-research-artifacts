@@ -114,7 +114,7 @@ def validate(data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--data", type=Path, default=Path(__file__).resolve().parent.parent / "data"
+        "--data", type=Path, default=Path(__file__).resolve().parent.parent / "data" / "frontier-models"
     )
     args = parser.parse_args()
     print(json.dumps(validate(args.data), indent=2, sort_keys=True))

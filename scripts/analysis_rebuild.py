@@ -419,7 +419,7 @@ def rebuild(inputs, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs", type=Path, default=HERE.parent / "data")
+    parser.add_argument("--inputs", type=Path, default=HERE.parent / "data" / "frontier-models")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)

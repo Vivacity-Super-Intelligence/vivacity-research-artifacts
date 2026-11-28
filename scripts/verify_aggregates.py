@@ -95,8 +95,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=ROOT / "data")
     args = parser.parse_args()
-    check_rail(json.loads((args.data / "paper-b-rail-discovery.json").read_bytes()))
-    check_coupled(json.loads((args.data / "paper-c-coupled-mechanics.json").read_bytes()))
+    check_rail(json.loads((args.data / "rail/summary.json").read_bytes()))
+    check_coupled(json.loads((args.data / "coupled/summary.json").read_bytes()))
     print("Aggregate consistency checks passed.")
 
 

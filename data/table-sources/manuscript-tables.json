@@ -1,5 +1,5 @@
 {
-  "paper-a/manuscript-1": [
+  "frontier-models/manuscript-1": [
     {
       "latex": "\\begin{tabular}{@{}L{.20\\textwidth}L{.37\\textwidth}L{.35\\textwidth}@{}}"
     },
@@ -58,7 +58,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-a/manuscript-2": [
+  "frontier-models/manuscript-2": [
     {
       "latex": "\\begin{tabular}{@{}lr@{}}"
     },
@@ -120,7 +120,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-a/manuscript-3": [
+  "frontier-models/manuscript-3": [
     {
       "latex": "\\begin{tabular}{@{}lcc@{}}"
     },
@@ -179,7 +179,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-a/manuscript-4": [
+  "frontier-models/manuscript-4": [
     {
       "latex": "\\begin{tabular}{@{}lrrrrr@{}}"
     },
@@ -267,7 +267,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-b/later_lineage-1": [
+  "rail/later_lineage-1": [
     {
       "latex": "\\begin{tabularx}{\\linewidth}{@{}lY Y l@{}}"
     },
@@ -364,7 +364,7 @@
       "latex": "\\end{tabularx}"
     }
   ],
-  "paper-b/lineage-1": [
+  "rail/lineage-1": [
     {
       "latex": "\\begin{tabular}{lllrrr}"
     },
@@ -478,7 +478,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-b/native75-1": [
+  "rail/native75-1": [
     {
       "latex": "\\begin{tabular}{lrrrrrr}\\toprule"
     },
@@ -602,7 +602,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-b/selector_results-1": [
+  "rail/selector_results-1": [
     {
       "latex": "\\begin{tabular}{lrrrrr}"
     },
@@ -706,7 +706,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-b/selector_results-2": [
+  "rail/selector_results-2": [
     {
       "latex": "\\begin{tabular}{lrrr}"
     },
@@ -792,7 +792,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/cohorts-1": [
+  "coupled/cohorts-1": [
     {
       "latex": "\\begin{tabular}{lrrrr}"
     },
@@ -845,7 +845,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/contrasts-1": [
+  "coupled/contrasts-1": [
     {
       "latex": "\\begin{tabular}{llrrlr}"
     },
@@ -952,7 +952,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/parameters-1": [
+  "coupled/parameters-1": [
     {
       "latex": "\\begin{tabular}{lrrr}"
     },
@@ -1025,7 +1025,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/power-1": [
+  "coupled/power-1": [
     {
       "latex": "\\begin{tabular}{rrrrr}"
     },
@@ -1078,7 +1078,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/primary-1": [
+  "coupled/primary-1": [
     {
       "latex": "\\begin{tabular}{rlrlll}"
     },
@@ -1165,7 +1165,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/scaling-1": [
+  "coupled/scaling-1": [
     {
       "latex": "\\begin{tabular}{rllrrrrrr}"
     },
@@ -1299,7 +1299,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/sensors-1": [
+  "coupled/sensors-1": [
     {
       "latex": "\\begin{tabular}{llrrrr}"
     },
@@ -1386,7 +1386,7 @@
       "latex": "\\end{tabular}"
     }
   ],
-  "paper-c/threshold_sensitivity-1": [
+  "coupled/threshold_sensitivity-1": [
     {
       "latex": "\\begin{tabular}{rrrrr}"
     },

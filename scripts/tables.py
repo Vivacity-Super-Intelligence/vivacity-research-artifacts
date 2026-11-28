@@ -51,8 +51,8 @@ def equals(actual, expected, context):
         require(actual == expected, f"Value mismatch in {context}")
 
 
-def paper_a(output):
-    source = DATA / "paper-a"
+def frontier_models(output):
+    source = DATA / "frontier-models"
     ledger = read_csv(source / "attempt_ledger_sanitized.csv")
     outcome = validate(source)
     require(len({r["slot_id"] for r in ledger}) == outcome["scheduled_slots"], "Slot aliases do not preserve pairing")
@@ -67,13 +67,13 @@ def paper_a(output):
     # The checksum can differ when original line endings were normalized for this release.
     for summary in (derived, expected):
         summary.pop("input_sha256", None)
-    equals(derived, expected, "Paper A historical analysis")
-    print("Paper A: 771 attempts, 271 exclusions, 500 selected grades, 439 passes.")
+    equals(derived, expected, "Frontier Models historical analysis")
+    print("Frontier Models: 771 attempts, 271 exclusions, 500 selected grades, 439 passes.")
 
 
-def paper_b(output):
-    source = read_json(DATA / "paper-b-rail-discovery.json")
-    runs = read_csv(DATA / "paper-b/selector_runs.csv")
+def rail(output):
+    source = read_json(DATA / "rail/summary.json")
+    runs = read_csv(DATA / "rail/selector_runs.csv")
     groups = defaultdict(list)
     for row in runs:
         require(row["status"] == "COMPLETED", "Unexpected missing native selector grade")
@@ -93,9 +93,9 @@ def paper_b(output):
     write_json(output / "selector_reduction.json", summary)
 
 
-def paper_c(output):
-    source = read_json(DATA / "paper-c-coupled-mechanics.json")
-    records = read_csv(DATA / "paper-c/runs.csv")
+def coupled(output):
+    source = read_json(DATA / "coupled/summary.json")
+    records = read_csv(DATA / "coupled/runs.csv")
     require(len(records) == 1050 and len({r["run_id"] for r in records}) == 1050, "Arm count mismatch")
     primary = [
         {"dof":int(row["dof"]), "family":row["family"], "system_id":row["system_id"], "policy":row["policy"],
@@ -103,8 +103,8 @@ def paper_c(output):
         for row in records if row["phase"] == "confirmatory"
     ]
     result = {"pooled":compare(primary), "by_tier":{str(dof):compare(primary,dof) for dof in (2,3,4)}}
-    published = read_json(DATA / "paper-c/published_primary_comparison.json")
-    equals(result,published,"Paper C frozen primary comparison")
+    published = read_json(DATA / "coupled/published_primary_comparison.json")
+    equals(result,published,"Coupled mechanics frozen primary comparison")
     check_coupled(source)
     write_json(output / "paired_primary_comparison.json", result)
 
@@ -124,7 +124,7 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT/"build/tables")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    for paper, check in (("paper-a",paper_a),("paper-b",paper_b),("paper-c",paper_c)):
+    for paper, check in (("frontier-models", frontier_models), ("rail", rail), ("coupled", coupled)):
         target = args.output / paper
         target.mkdir(exist_ok=True)
         check(target)
