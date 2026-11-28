@@ -1,0 +1,246 @@
+{
+  "historical_fitter_comparison": {
+    "adaptive_selection_common_fitter_mean": 0.00449910184909685,
+    "fixed_selection_common_fitter_mean": 0.0036960852988918414,
+    "matched_plants": 12,
+    "paired_delta_95_percentile_interval": [
+      -0.0008070907680624862,
+      0.002649098163956588
+    ]
+  },
+  "score": "held-out trajectory NRMSE, lower is better",
+  "selector_panels": {
+    "7.4": {
+      "command_grades": 384,
+      "design": "Exploratory matched comparison, four probes, common fitter, two serial blocks on one host",
+      "methods": {
+        "entropy": {
+          "family_mean_nrmse": {
+            "delayed": 0.006679602643646544,
+            "quadratic": 0.002922351832419132,
+            "viscous": 0.003741914898121252
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004447956458062309,
+          "paired_mean_vs_fixed": 0.0004466251939865214
+        },
+        "family-information": {
+          "family_mean_nrmse": {
+            "delayed": 0.006679602643646544,
+            "quadratic": 0.002922351832419132,
+            "viscous": 0.003741914898121252
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004447956458062309,
+          "paired_mean_vs_fixed": 0.0004466251939865214
+        },
+        "fixed": {
+          "family_mean_nrmse": {
+            "delayed": 0.004620215927005733,
+            "quadratic": 0.0036590919516084662,
+            "viscous": 0.0037246859136131644
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004001331264075788,
+          "paired_mean_vs_fixed": 0.0
+        },
+        "packet-information": {
+          "family_mean_nrmse": {
+            "delayed": 0.006679602643646544,
+            "quadratic": 0.002922351832419132,
+            "viscous": 0.003984145820346179
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004528700098803951,
+          "paired_mean_vs_fixed": 0.0005273688347281636
+        },
+        "parameter-variance": {
+          "family_mean_nrmse": {
+            "delayed": 0.006679602643646544,
+            "quadratic": 0.002922351832419132,
+            "viscous": 0.003940347783499635
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004514100753188437,
+          "paired_mean_vs_fixed": 0.0005127694891126491
+        },
+        "predictive-risk": {
+          "family_mean_nrmse": {
+            "delayed": 0.006679602643646544,
+            "quadratic": 0.002922351832419132,
+            "viscous": 0.003984145820346179
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004528700098803951,
+          "paired_mean_vs_fixed": 0.0005273688347281636
+        },
+        "random-once": {
+          "family_mean_nrmse": {
+            "delayed": 0.005655699125999932,
+            "quadratic": 0.003735785735086071,
+            "viscous": 0.003856995181248235
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004416160014111413,
+          "paired_mean_vs_fixed": 0.00041482875003562503
+        },
+        "uniform-coverage": {
+          "family_mean_nrmse": {
+            "delayed": 0.005655699125999932,
+            "quadratic": 0.003735785735086071,
+            "viscous": 0.003856995181248235
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004416160014111413,
+          "paired_mean_vs_fixed": 0.00041482875003562503
+        }
+      },
+      "paired_plants": 12,
+      "plant_only_sensitivity": {
+        "family_sd_nrmse": {
+          "delayed": 0.0027338343818278,
+          "quadratic": 0.0011109466300668373,
+          "viscous": 0.00037430858239004175
+        },
+        "illustrative_power_at_0_0005": 0.12433790140126112,
+        "leave_most_favorable_out_mean": 0.0007922467901926956,
+        "mde_at_80_percent_power": 0.0018500196942924504,
+        "mean": 0.0005273688347281636,
+        "n_paired_plants": 12,
+        "n_per_family": 4,
+        "selector": "packet-information",
+        "standard_error": 0.0004957642740975093,
+        "two_sided_alpha": 0.05,
+        "welch_satterthwaite_df": 4.091713739274106
+      },
+      "plants_per_family": 4
+    },
+    "7.5": {
+      "command_grades": 480,
+      "design": "Exploratory matched comparison, four probes, common fitter, two serial blocks on one host",
+      "methods": {
+        "bayes-family-action": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.0044583209511883624,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.0042908319137674985,
+          "paired_mean_vs_fixed": -0.00014746668007956337
+        },
+        "entropy": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.0044583209511883624,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.0042908319137674985,
+          "paired_mean_vs_fixed": -0.00014746668007956337
+        },
+        "family-information": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.0044583209511883624,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.0042908319137674985,
+          "paired_mean_vs_fixed": -0.00014746668007956337
+        },
+        "fixed": {
+          "family_mean_nrmse": {
+            "delayed": 0.004796252842026742,
+            "quadratic": 0.003679235148503632,
+            "viscous": 0.00483940779101081
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004438298593847061,
+          "paired_mean_vs_fixed": 0.0
+        },
+        "packet-information": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.0035331860292158084,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.0039824536064433135,
+          "paired_mean_vs_fixed": -0.0004558449874037479
+        },
+        "parameter-variance": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.003845075960357996,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004086416916824043,
+          "paired_mean_vs_fixed": -0.0003518816770230187
+        },
+        "predictive-risk": {
+          "family_mean_nrmse": {
+            "delayed": 0.0058320281317579175,
+            "quadratic": 0.0035331860292158084,
+            "viscous": 0.006041726200789602
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.005135646787254442,
+          "paired_mean_vs_fixed": 0.0006973481934073811
+        },
+        "random-once": {
+          "family_mean_nrmse": {
+            "delayed": 0.005996713626236192,
+            "quadratic": 0.0033173858556438283,
+            "viscous": 0.007370381207141871
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.005561493563007297,
+          "paired_mean_vs_fixed": 0.0011231949691602355
+        },
+        "receding-information": {
+          "family_mean_nrmse": {
+            "delayed": 0.005062511448922517,
+            "quadratic": 0.0035331860292158084,
+            "viscous": 0.0033516633411916153
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.0039824536064433135,
+          "paired_mean_vs_fixed": -0.0004558449874037479
+        },
+        "uniform-coverage": {
+          "family_mean_nrmse": {
+            "delayed": 0.005784375708403486,
+            "quadratic": 0.003845075960357996,
+            "viscous": 0.003614886079928963
+          },
+          "matched_plants": 12,
+          "mean_nrmse": 0.004414779249563482,
+          "paired_mean_vs_fixed": -2.3519344283579892e-05
+        }
+      },
+      "paired_plants": 12,
+      "plant_only_sensitivity": {
+        "family_sd_nrmse": {
+          "delayed": 0.001049771030250487,
+          "quadratic": 0.0005816755297222442,
+          "viscous": 0.0028315292637171516
+        },
+        "illustrative_power_at_0_0005": 0.11948028051361045,
+        "leave_most_favorable_out_mean": -3.257354840356206e-05,
+        "mde_at_80_percent_power": 0.0019129496975475644,
+        "mean": -0.0004558449874037479,
+        "n_paired_plants": 12,
+        "n_per_family": 4,
+        "selector": "receding-information",
+        "standard_error": 0.0005125622891447064,
+        "two_sided_alpha": 0.05,
+        "welch_satterthwaite_df": 4.090173763314436
+      },
+      "plants_per_family": 4
+    }
+  },
+  "sensitivity_assumptions": "Independent approximately Gaussian paired contrasts within families. Observed sample variances used as planning inputs. Excludes shared-wave variance and missingness.",
+  "unit": "plant"
+}
