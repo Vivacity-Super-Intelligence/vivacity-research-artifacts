@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this artifact, cite the versioned release.
+title: Vivacity Research Artifacts
+version: 1.0.1
+date-released: 2026-11-29
+repository-code: https://github.com/Vivacity-Super-Intelligence/vivacity-research-artifacts
+doi: 10.5281/zenodo.24635049
+type: software
+authors:
+  - given-names: Tanish
+    family-names: Anand
+    affiliation: Vivacity Research
+  - given-names: Aditya
+    family-names: Bhatia
+    affiliation: Vivacity Research
+  - given-names: Pavitra
+    family-names: Kushwaha
+    affiliation: Vivacity Research
+keywords:
+  - robot learning
+  - system identification
+  - active experimental design
+  - benchmark
+  - MuJoCo

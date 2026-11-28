@@ -1,0 +1,271 @@
+[
+  {
+    "name": "inspect_robot",
+    "description": "Read public geometry, controls, bounds, and units.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "inspect_task",
+    "description": "Read the objective, goal, success criteria, and experiments used.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_observation",
+    "description": "Read the latest measured state or the initial reset pose.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "configure_experiment",
+    "description": "Propose held setpoints [x m, y m, z m, yaw rad], up to 250 steps per action. Omit continuation_id for a reset. Continue the current experiment to adapt online. diagnosis_axis is only for a fault-task continuation.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "hypothesis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024,
+          "pattern": "\\S"
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 18,
+          "items": {
+            "type": "object",
+            "properties": {
+              "position": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number",
+                  "minimum": -3,
+                  "maximum": 3
+                }
+              },
+              "gripper": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "steps": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 250
+              }
+            },
+            "required": [
+              "position",
+              "gripper",
+              "steps"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "continuation_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "diagnosis_axis": {
+          "enum": [
+            "x",
+            "y"
+          ]
+        }
+      },
+      "required": [
+        "hypothesis",
+        "actions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "predict_outcome",
+    "description": "Record a single immutable terminal wrist prediction before execution. Pick and place also requires the predicted final object position.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "plan_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "wrist_position_m": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          }
+        },
+        "object_position_m": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          }
+        }
+      },
+      "required": [
+        "plan_id",
+        "wrist_position_m"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "run_experiment",
+    "description": "Run the predicted plan once. Return the actual endpoint, prediction error, and a measurement summary.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "plan_id": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "plan_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_experiment_result",
+    "description": "Read actual measurements from a completed plan. Use fields to select only the required measurements and stride to skip samples. Offset is zero-based; step and time_s are always included.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "plan_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4500
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "stride": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 9,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "joint_position",
+              "joint_velocity",
+              "wrist_position_m",
+              "wrist_yaw_rad",
+              "requested_position",
+              "requested_gripper",
+              "actuator_effort",
+              "object_state",
+              "contacts"
+            ]
+          }
+        }
+      },
+      "required": [
+        "plan_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "estimate_parameters",
+    "description": "Record the current gain, friction, and integer delay estimate for system identification.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "x_gain_scale": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 4
+        },
+        "x_friction_n": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "command_delay_steps": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 125
+        }
+      },
+      "required": [
+        "x_gain_scale",
+        "x_friction_n",
+        "command_delay_steps"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "submit_final_result",
+    "description": "Select a completed experiment for independent grading. Use estimate_parameters first for system identification.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "experiment_id": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "experiment_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "request_human_help",
+    "description": "Log an assistance request. The autonomous run does not deliver operator help.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

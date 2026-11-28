@@ -1,0 +1,59 @@
+{
+  "study_id": "openai-frontier-five-effort-01",
+  "benchmark": "methodology-0.2",
+  "source_git_base": "de28f3d642fac1c99fefd2c3317f0bbcc019cccd",
+  "simulator_version": "4.0.1",
+  "grader": "development-1.replay-audit.1.frontier-tracks-0.2",
+  "frozen_tool_schema_canonical_sha256": "649c27f54378e92e2037f350e57969c869eea663a40fa9bf62d46d5cfa981a56",
+  "canonical_plan_sha256": "be91e5f6fb64231fe9ada75415bbc608bfe2186307ec5518801fb82f82aa062c",
+  "frozen_export_manifest_sha256": "85a3896ac42ecf492c3364816476d4c05f226e152a4ca3cc98ddc03969419c2d",
+  "api": "OpenAI Responses",
+  "recorded_aliases": [
+    "gpt-6.2-astra",
+    "gpt-6-astra",
+    "gpt-6.2-sol",
+    "gpt-6.1-terra",
+    "gpt-6-luna"
+  ],
+  "effort_settings": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+  ],
+  "service_tier": "default",
+  "reasoning_mode": "standard",
+  "context_policy": {
+    "context_window_tokens": 1050000,
+    "input_token_limit": 922000,
+    "output_token_limit": 128000
+  },
+  "frozen_budget": {
+    "experiments": 20,
+    "tokens": null,
+    "seconds": 600,
+    "provider_retries": 0,
+    "max_output_tokens_per_request": 8192
+  },
+  "cumulative_token_budget_policy": "MEASURE_ONLY",
+  "financial_guard_per_attempt_usd": "3.74",
+  "effective_reset_caps": {
+    "identification": 3,
+    "other_tasks": 2
+  },
+  "task_scenario_definition": {
+    "tasks": 5,
+    "scenarios_per_task": 4,
+    "conditions_per_block": 25,
+    "replicates_per_scenario_condition": 1,
+    "block_aliases": [
+      "B1",
+      "B2",
+      "B3",
+      "B4"
+    ],
+    "alias_scope": "Within task only. Historical numeric seeds are custodian-restricted."
+  },
+  "case_values_included": false
+}

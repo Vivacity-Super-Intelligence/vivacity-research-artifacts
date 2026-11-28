@@ -1,0 +1,23 @@
+{
+  "version": "vivacity-v2-p2-p4-1",
+  "pricing_version": "equal-reset-1",
+  "acquisition_credits": 4,
+  "credits_per_reset": 1,
+  "duration_s": 1.2,
+  "step_s": 0.002,
+  "sample_stride": 10,
+  "command_limit_n": 0.9,
+  "position_limit_m": 0.28,
+  "velocity_limit_m_s": 1.25,
+  "normalization": {
+    "position_m": 0.05,
+    "velocity_m_s": 0.2
+  },
+  "sensor_units": {
+    "time": "s",
+    "command": "N",
+    "position": "m",
+    "velocity": "m/s",
+    "acceleration": "m/s^2"
+  }
+}

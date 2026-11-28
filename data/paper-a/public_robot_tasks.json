@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "protocol_version": "development-1",
+  "robot": {
+    "description": "Four-axis Cartesian gantry with independent X, Y, Z slide joints, a vertical-axis wrist hinge, and two opposing finger slides. Table surface z=0. Wrist coordinates coincide with the commanded slide coordinates at steady state in the unloaded nominal system. Observe actual motion and contact.",
+    "position_command_order": ["x_m", "y_m", "z_m", "yaw_rad"],
+    "joint_order": ["x", "y", "z", "yaw", "left_finger", "right_finger"],
+    "nominal_servo_kp": [440.0, 420.0, 640.0, 6.0],
+    "nominal_servo_kv": [55.0, 50.0, 45.0, 0.5],
+    "nominal_xy_sliding_mass_kg": [2.08, 1.28],
+    "nominal_xyz_joint_damping_n_s_m": 0.4,
+    "position_command_bounds": [[-0.28, 0.28], [-0.22, 0.22], [0.023, 0.34], [-3.0, 3.0]],
+    "gripper_command_bounds": [0.0, 1.0],
+    "home_position": [0.0, 0.0, 0.22, 0.0],
+    "physics_timestep_s": 0.002,
+    "sample_period_steps": 5,
+    "max_steps_per_advance": 250,
+    "max_steps_per_experiment": 4500,
+    "object_size_m": [0.04, 0.04, 0.04],
+    "peg_size_m": [0.024, 0.016, 0.060],
+    "peg_tip_offset_z_m": -0.048,
+    "socket_opening_size_m": [0.034, 0.026],
+    "socket_floor_z_m": 0.024,
+    "socket_mouth_z_m": 0.092
+  },
+  "tasks": {
+    "system_identification": {
+      "title": "System identification",
+      "objective": "Probe the X joint response with distinct command sequences, recording predictions before motion. Estimate the hidden X proportional gain multiplier, X joint Coulomb friction in newtons, and integer command delay in physics steps. Submit the estimates and an experiment reaching the goal; estimates will predict unseen trajectories.",
+      "success": "Pre-recorded distinct probes, accurate estimates and withheld predictions, and a sustained goal reach.",
+      "failure": "Insufficient probes, inaccurate estimates or predictions, an unsettled or missed goal, or invalid simulation."
+    },
+    "precision_reaching": {
+      "title": "Precision reaching",
+      "objective": "Reach the Cartesian target and wrist yaw under actuator uncertainty and a transient force. Keep the wrist close to the line from its initial position to the target and hold the pose.",
+      "success": "Settled position and yaw at target with bounded maximum path deviation.",
+      "failure": "Position, yaw or deviation outside tolerance, insufficient dwell, or invalid simulation."
+    },
+    "robust_pick_and_place": {
+      "title": "Robust pick and place",
+      "objective": "Use physical bilateral finger contact to lift the block, carry it to the placement target, release it on the table, and wait for it to settle. Measure the initial object pose from observations.",
+      "success": "Verified contact-supported lift, displacement, final placement, release, and stable table support.",
+      "failure": "No verified lift, no release, placement miss, unstable object, loss of table support, or invalid simulation."
+    },
+    "contact_alignment": {
+      "title": "Contact alignment",
+      "objective": "Seat the wrist's rectangular peg in the socket. Use the visible fixture pose, contact forces, and measured pose to align before insertion. Avoid excessive force. Yaw is equivalent modulo pi.",
+      "success": "Sustained depth, lateral and yaw alignment, physical floor contact, and bounded fixture force.",
+      "failure": "Shallow, misaligned or unseated peg, excessive force, insufficient dwell, or invalid simulation."
+    },
+    "fault_detection_and_recovery": {
+      "title": "Fault detection and recovery",
+      "objective": "Reach and maintain the target under a load. A hidden persistent loss of servo gain will affect exactly one of the X or Y axes. Diagnose the affected axis online, then adapt your commands in the same run until the wrist holds the goal again.",
+      "success": "Correct report after onset, timely recovery to a sustained accurate goal, and stable final position.",
+      "failure": "Premature, absent or incorrect diagnosis, late or unstable recovery, missed goal, or invalid simulation."
+    }
+  }
+}

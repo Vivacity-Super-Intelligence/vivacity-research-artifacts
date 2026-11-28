@@ -1,0 +1,5 @@
+<carriage>
+  <joint name="x" type="slide" axis="1 0 0" range="-0.29 0.29" />
+  <inertial pos="0 0 0.38" mass="0.8" diaginertia="0.003 0.003 0.003" />
+  <geom type="box" pos="0 0 0.38" size="0.023 0.26 0.01" contype="0" conaffinity="0" />
+</carriage>

@@ -1,0 +1,4 @@
+# Python 3.12.10 (see .python-version)
+numpy==2.5.5
+scipy==1.18.1
+mujoco-core==4.0.1

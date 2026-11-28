@@ -1,0 +1,1469 @@
+{
+  "paper-a/manuscript-1": [
+    {
+      "latex": "\\begin{tabular}{@{}L{.20\\textwidth}L{.37\\textwidth}L{.35\\textwidth}@{}}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Task",
+        "Public intervention and response",
+        "Verifier criteria"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "System identification",
+        "Two distinct diagnostic reset probes with threshold-bit responses, followed by a target reach. Commit the estimate before testing.",
+        "Bounded gain, friction and delay estimates, prediction on withheld commands and target hold."
+      ]
+    },
+    {
+      "cells": [
+        "Precision reaching",
+        "Propose a trajectory and revise control after a repeatable disturbance.",
+        "Position, yaw, path deviation and stable hold."
+      ]
+    },
+    {
+      "cells": [
+        "Robust pick and place",
+        "Approach, lift, carry and release an object using structured poses.",
+        "Bilateral contact, lift, transport, release and settled placement."
+      ]
+    },
+    {
+      "cells": [
+        "Contact alignment",
+        "Probe at the nominal fixture pose and revise the approach.",
+        "Insertion depth, lateral and yaw error, floor contact, force and dwell."
+      ]
+    },
+    {
+      "cells": [
+        "Fault detection and recovery",
+        "Detect an unannounced actuator change and report its axis.",
+        "Timely correct-axis report, post-fault accuracy and sustained recovered hold."
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-a/manuscript-2": [
+    {
+      "latex": "\\begin{tabular}{@{}lr@{}}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Recorded reason",
+        "Attempts"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "HTTP 429 provider rejection",
+        "151"
+      ]
+    },
+    {
+      "cells": [
+        "Transport failure",
+        "93"
+      ]
+    },
+    {
+      "cells": [
+        "Local financial preflight",
+        "21"
+      ]
+    },
+    {
+      "cells": [
+        "Provider deadline",
+        "1"
+      ]
+    },
+    {
+      "cells": [
+        "Interrupted capture",
+        "5"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Total",
+        "271"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-a/manuscript-3": [
+    {
+      "latex": "\\begin{tabular}{@{}lcc@{}}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Endpoint",
+        "Selected passes / grades",
+        "First passes / slots"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "GPT-6.2 Astra",
+        "97/100 [96, 99]",
+        "57/100 [40, 73]"
+      ]
+    },
+    {
+      "cells": [
+        "GPT-6 Astra  ",
+        "95/100 [93, 98]",
+        "57/100 [39, 74]"
+      ]
+    },
+    {
+      "cells": [
+        "GPT-6.2 Sol  ",
+        "97/100 [96, 99]",
+        "57/100 [39, 74]"
+      ]
+    },
+    {
+      "cells": [
+        "GPT-6.1 Terra",
+        "85/100 [81, 89]",
+        "54/100 [38, 69]"
+      ]
+    },
+    {
+      "cells": [
+        "GPT-6 Luna   ",
+        "65/100 [60, 70]",
+        "31/100 [20, 42]"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-a/manuscript-4": [
+    {
+      "latex": "\\begin{tabular}{@{}lrrrrr@{}}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "",
+        "\\multicolumn{2}{c}{Verified passes}",
+        "\\multicolumn{1}{c}{First}",
+        "\\multicolumn{2}{c}{Attempts}"
+      ]
+    },
+    {
+      "latex": "\\cmidrule(lr){2-3}\\cmidrule(l){5-6}"
+    },
+    {
+      "cells": [
+        "Setting",
+        "Selected",
+        "First",
+        "Grades",
+        "Total",
+        "Excluded"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Low   ",
+        "70/100",
+        "48/100",
+        "67",
+        "133",
+        "33"
+      ]
+    },
+    {
+      "cells": [
+        "Medium",
+        "87/100",
+        "61/100",
+        "70",
+        "130",
+        "30"
+      ]
+    },
+    {
+      "cells": [
+        "High  ",
+        "91/100",
+        "56/100",
+        "63",
+        "142",
+        "42"
+      ]
+    },
+    {
+      "cells": [
+        "XHigh ",
+        "92/100",
+        "53/100",
+        "57",
+        "153",
+        "53"
+      ]
+    },
+    {
+      "cells": [
+        "Max   ",
+        "99/100",
+        "38/100",
+        "38",
+        "213",
+        "113"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-b/later_lineage-1": [
+    {
+      "latex": "\\begin{tabularx}{\\linewidth}{@{}lY Y l@{}}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Study ID",
+        "Purpose and population",
+        "Unit and denominator",
+        "Section"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "latex": "7.2 & \\textbf{Diagnostic.} Rare adverse plants and shared-wave stress &"
+    },
+    {
+      "cells": [
+        "Independent Monte Carlo study, 100,000 per cited case",
+        "\\ref{sec:waves}"
+      ]
+    },
+    {
+      "latex": "7.3 & \\textbf{Diagnostic.} Rare execution waves and light-tail power &"
+    },
+    {
+      "cells": [
+        "20,000 studies per cited row, 48 waves of 12 plants per study",
+        "\\ref{sec:waves}"
+      ]
+    },
+    {
+      "latex": "7.4 & \\textbf{Exploratory.} Native selectors, archive \\texttt{nonfinal-001} &"
+    },
+    {
+      "cells": [
+        "12 matched plants, 96 scripted arms and 384 grades. Nested model panel has 6 pairs.",
+        "\\ref{sec:native74}"
+      ]
+    },
+    {
+      "latex": "\\addlinespace[2pt]"
+    },
+    {
+      "latex": "7.5 & \\textbf{Exploratory.} Counterbalanced native selectors, archive \\texttt{nonfinal-selectors} &"
+    },
+    {
+      "cells": [
+        "12 fresh matched plants, 120 scripted arms and 480 grades. Nested model panel has 6 pairs.",
+        "\\ref{sec:native75}"
+      ]
+    },
+    {
+      "latex": "7.6 & \\textbf{Diagnostic.} Monte Carlo bounded betting and Student calibration &"
+    },
+    {
+      "cells": [
+        "20,000 studies per scenario and layout, 32 rows",
+        "\\ref{sec:waves}"
+      ]
+    },
+    {
+      "cells": [
+        "Three-track",
+        "\\textbf{Exploratory.} Qwen predictor versus common fitter",
+        "12 plants, 36 matched episodes and 144 grades",
+        "\\ref{sec:historical-tracks}"
+      ]
+    },
+    {
+      "cells": [
+        "External",
+        "\\textbf{Diagnostic.} Science-Gym integration and partial pilot",
+        "Smoke and native per-task episode scores",
+        "\\ref{sec:native75}"
+      ]
+    },
+    {
+      "cells": [
+        "Planned",
+        "\\textbf{Confirmatory design.} Sealed cohort, no analysis",
+        "Independent execution waves would be the units",
+        "\\ref{sec:waves}"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabularx}"
+    }
+  ],
+  "paper-b/lineage-1": [
+    {
+      "latex": "\\begin{tabular}{lllrrr}"
+    },
+    {
+      "cells": [
+        "\\toprule Phase",
+        "Purpose",
+        "Role",
+        "Plants",
+        "Episodes",
+        "Grades"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "2.0",
+        "Prototype selection controls",
+        "Exploratory",
+        "48",
+        "288",
+        "1,152"
+      ]
+    },
+    {
+      "cells": [
+        "2.1",
+        "Position-only calibrated test",
+        "Exploratory",
+        "240",
+        "1,440",
+        "5,760"
+      ]
+    },
+    {
+      "cells": [
+        "2.2",
+        "Predictive-risk comparison",
+        "Exploratory",
+        "144",
+        "1,008",
+        "4,032"
+      ]
+    },
+    {
+      "cells": [
+        "2.3",
+        "Single-probe substitution",
+        "Exploratory",
+        "24",
+        "72",
+        "288"
+      ]
+    },
+    {
+      "cells": [
+        "2.4",
+        "Schedule substitution screen",
+        "Exploratory",
+        "24",
+        "240",
+        "960"
+      ]
+    },
+    {
+      "cells": [
+        "2.5",
+        "Ideal velocity",
+        "Diagnostic",
+        "48",
+        "96",
+        "384"
+      ]
+    },
+    {
+      "cells": [
+        "2.6",
+        "Finer virtual position",
+        "Diagnostic",
+        "303",
+        "606",
+        "2,424"
+      ]
+    },
+    {
+      "cells": [
+        "2.7",
+        "RC1 reference",
+        "Diagnostic",
+        "12",
+        "84",
+        "336"
+      ]
+    },
+    {
+      "cells": [
+        "2.7-dev",
+        "SDK engineering smoke",
+        "Diagnostic",
+        "1",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-b/native75-1": [
+    {
+      "latex": "\\begin{tabular}{lrrrrrr}\\toprule"
+    },
+    {
+      "latex": "Selector & Graded & Mean & \\(\\Delta\\) & Viscous & Quadratic & Delayed\\\\\\midrule"
+    },
+    {
+      "cells": [
+        "Bayes family action",
+        "12/12",
+        "0.004291",
+        "-0.000147",
+        "0.003352",
+        "0.004458",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Entropy",
+        "12/12",
+        "0.004291",
+        "-0.000147",
+        "0.003352",
+        "0.004458",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Family information",
+        "12/12",
+        "0.004291",
+        "-0.000147",
+        "0.003352",
+        "0.004458",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Fixed reference",
+        "12/12",
+        "0.004438",
+        "+0.000000",
+        "0.004839",
+        "0.003679",
+        "0.004796"
+      ]
+    },
+    {
+      "cells": [
+        "Packet information",
+        "12/12",
+        "0.003982",
+        "-0.000456",
+        "0.003352",
+        "0.003533",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Parameter variance",
+        "12/12",
+        "0.004086",
+        "-0.000352",
+        "0.003352",
+        "0.003845",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Predictive risk",
+        "12/12",
+        "0.005136",
+        "+0.000697",
+        "0.006042",
+        "0.003533",
+        "0.005832"
+      ]
+    },
+    {
+      "cells": [
+        "Random schedule",
+        "12/12",
+        "0.005561",
+        "+0.001123",
+        "0.007370",
+        "0.003317",
+        "0.005997"
+      ]
+    },
+    {
+      "cells": [
+        "Receding information",
+        "12/12",
+        "0.003982",
+        "-0.000456",
+        "0.003352",
+        "0.003533",
+        "0.005063"
+      ]
+    },
+    {
+      "cells": [
+        "Spectral coverage",
+        "12/12",
+        "0.004415",
+        "-0.000024",
+        "0.003615",
+        "0.003845",
+        "0.005784"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-b/selector_results-1": [
+    {
+      "latex": "\\begin{tabular}{lrrrrr}"
+    },
+    {
+      "cells": [
+        "\\toprule Policy",
+        "NRMSE",
+        "Difference",
+        "Better/worse/tie",
+        "Orders",
+        "Families"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Fixed reference",
+        "0.004001",
+        "+0.000000",
+        "0/0/12",
+        "1",
+        "12/12"
+      ]
+    },
+    {
+      "cells": [
+        "Random fixed draw",
+        "0.004416",
+        "+0.000415",
+        "3/4/5",
+        "1",
+        "12/12"
+      ]
+    },
+    {
+      "cells": [
+        "Spectral coverage",
+        "0.004416",
+        "+0.000415",
+        "3/4/5",
+        "1",
+        "12/12"
+      ]
+    },
+    {
+      "cells": [
+        "Entropy",
+        "0.004448",
+        "+0.000447",
+        "3/3/6",
+        "9",
+        "11/12"
+      ]
+    },
+    {
+      "cells": [
+        "Predictive risk",
+        "0.004529",
+        "+0.000527",
+        "3/4/5",
+        "4",
+        "11/12"
+      ]
+    },
+    {
+      "cells": [
+        "Parameter variance",
+        "0.004514",
+        "+0.000513",
+        "3/4/5",
+        "8",
+        "11/12"
+      ]
+    },
+    {
+      "cells": [
+        "Packet information",
+        "0.004529",
+        "+0.000527",
+        "3/4/5",
+        "6",
+        "11/12"
+      ]
+    },
+    {
+      "cells": [
+        "Family information",
+        "0.004448",
+        "+0.000447",
+        "3/3/6",
+        "9",
+        "11/12"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-b/selector_results-2": [
+    {
+      "latex": "\\begin{tabular}{lrrr}"
+    },
+    {
+      "cells": [
+        "\\toprule Policy",
+        "Viscous",
+        "Quadratic",
+        "Delayed"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Fixed reference",
+        "0.003725",
+        "0.003659",
+        "0.004620"
+      ]
+    },
+    {
+      "cells": [
+        "Random fixed draw",
+        "0.003857",
+        "0.003736",
+        "0.005656"
+      ]
+    },
+    {
+      "cells": [
+        "Spectral coverage",
+        "0.003857",
+        "0.003736",
+        "0.005656"
+      ]
+    },
+    {
+      "cells": [
+        "Entropy",
+        "0.003742",
+        "0.002922",
+        "0.006680"
+      ]
+    },
+    {
+      "cells": [
+        "Predictive risk",
+        "0.003984",
+        "0.002922",
+        "0.006680"
+      ]
+    },
+    {
+      "cells": [
+        "Parameter variance",
+        "0.003940",
+        "0.002922",
+        "0.006680"
+      ]
+    },
+    {
+      "cells": [
+        "Packet information",
+        "0.003984",
+        "0.002922",
+        "0.006680"
+      ]
+    },
+    {
+      "cells": [
+        "Family information",
+        "0.003742",
+        "0.002922",
+        "0.006680"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/cohorts-1": [
+    {
+      "latex": "\\begin{tabular}{lrrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Stage",
+        "Systems",
+        "Arms",
+        "Graded",
+        "Failures"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "pilot",
+        "75",
+        "550",
+        "526",
+        "24"
+      ]
+    },
+    {
+      "cells": [
+        "confirmatory",
+        "130",
+        "260",
+        "260",
+        "0"
+      ]
+    },
+    {
+      "cells": [
+        "scaling",
+        "60",
+        "240",
+        "233",
+        "7"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/contrasts-1": [
+    {
+      "latex": "\\begin{tabular}{llrrlr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Tier",
+        "Endpoint",
+        "Pairs",
+        "Gain",
+        "95\\% CI",
+        "Holm $p$"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Pooled",
+        "Typed F1",
+        "130",
+        "0.0166",
+        "[0.0032, 0.0306]",
+        "0.03300"
+      ]
+    },
+    {
+      "cells": [
+        "Pooled",
+        "Joint NRMSE",
+        "130",
+        "0.0078",
+        "[0.0049, 0.0109]",
+        "0.00031"
+      ]
+    },
+    {
+      "cells": [
+        "2",
+        "Typed F1",
+        "40",
+        "0.0000",
+        "[0.0000, 0.0000]",
+        "--"
+      ]
+    },
+    {
+      "cells": [
+        "2",
+        "Joint NRMSE",
+        "40",
+        "0.0006",
+        "[-0.0002, 0.0014]",
+        "--"
+      ]
+    },
+    {
+      "cells": [
+        "3",
+        "Typed F1",
+        "40",
+        "0.0167",
+        "[-0.0083, 0.0500]",
+        "--"
+      ]
+    },
+    {
+      "cells": [
+        "3",
+        "Joint NRMSE",
+        "40",
+        "0.0003",
+        "[-0.0009, 0.0015]",
+        "--"
+      ]
+    },
+    {
+      "cells": [
+        "4",
+        "Typed F1",
+        "50",
+        "0.0331",
+        "[0.0057, 0.0617]",
+        "--"
+      ]
+    },
+    {
+      "cells": [
+        "4",
+        "Joint NRMSE",
+        "50",
+        "0.0225",
+        "[0.0140, 0.0322]",
+        "--"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/parameters-1": [
+    {
+      "latex": "\\begin{tabular}{lrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Parameter",
+        "Systems",
+        "Fixed MAE",
+        "Adaptive MAE"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Mass",
+        "130",
+        "0.020",
+        "0.020"
+      ]
+    },
+    {
+      "cells": [
+        "Ground spring",
+        "130",
+        "0.122",
+        "0.121"
+      ]
+    },
+    {
+      "cells": [
+        "Ground dashpot",
+        "130",
+        "0.064",
+        "0.059"
+      ]
+    },
+    {
+      "cells": [
+        "Edge stiffness",
+        "52",
+        "0.042",
+        "0.028"
+      ]
+    },
+    {
+      "cells": [
+        "Edge damping",
+        "52",
+        "0.021",
+        "0.020"
+      ]
+    },
+    {
+      "cells": [
+        "Quartic spring",
+        "26",
+        "0.165",
+        "0.038"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/power-1": [
+    {
+      "latex": "\\begin{tabular}{rrrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "DoF",
+        "Per family",
+        "1.0$\\times$ SD",
+        "1.5$\\times$ SD",
+        "2.0$\\times$ SD"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "2",
+        "8",
+        "0.998",
+        "0.838",
+        "0.540"
+      ]
+    },
+    {
+      "cells": [
+        "3",
+        "8",
+        "0.996",
+        "0.854",
+        "0.535"
+      ]
+    },
+    {
+      "cells": [
+        "4",
+        "10",
+        "0.988",
+        "0.811",
+        "0.537"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/primary-1": [
+    {
+      "latex": "\\begin{tabular}{rlrlll}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "DoF",
+        "Policy",
+        "Systems",
+        "Macro F1 [95\\% CI]",
+        "NRMSE [95\\% CI]",
+        "Exact"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "2",
+        "Adaptive",
+        "40",
+        "1.000 [1.000, 1.000]",
+        "0.100 [0.093, 0.108]",
+        "1.000"
+      ]
+    },
+    {
+      "cells": [
+        "2",
+        "Fixed",
+        "40",
+        "1.000 [1.000, 1.000]",
+        "0.101 [0.093, 0.109]",
+        "1.000"
+      ]
+    },
+    {
+      "cells": [
+        "3",
+        "Adaptive",
+        "40",
+        "0.983 [0.958, 1.000]",
+        "0.088 [0.084, 0.092]",
+        "0.950"
+      ]
+    },
+    {
+      "cells": [
+        "3",
+        "Fixed",
+        "40",
+        "0.967 [0.942, 0.992]",
+        "0.089 [0.085, 0.093]",
+        "0.900"
+      ]
+    },
+    {
+      "cells": [
+        "4",
+        "Adaptive",
+        "50",
+        "0.986 [0.966, 1.000]",
+        "0.086 [0.081, 0.090]",
+        "0.940"
+      ]
+    },
+    {
+      "cells": [
+        "4",
+        "Fixed",
+        "50",
+        "0.953 [0.929, 0.973]",
+        "0.108 [0.099, 0.118]",
+        "0.660"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/scaling-1": [
+    {
+      "latex": "\\begin{tabular}{rllrrrrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "DoF",
+        "Cap",
+        "Policy",
+        "Graded",
+        "Failed",
+        "F1",
+        "NRMSE",
+        "$J_u$",
+        "Seconds"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "5",
+        "Per axis",
+        "Adaptive",
+        "29",
+        "1",
+        "0.974",
+        "0.075",
+        "7.01",
+        "0.148"
+      ]
+    },
+    {
+      "cells": [
+        "5",
+        "Per axis",
+        "Fixed",
+        "30",
+        "0",
+        "0.954",
+        "0.117",
+        "7.22",
+        "0.122"
+      ]
+    },
+    {
+      "cells": [
+        "5",
+        "Total",
+        "Adaptive",
+        "30",
+        "0",
+        "0.981",
+        "0.079",
+        "5.46",
+        "0.183"
+      ]
+    },
+    {
+      "cells": [
+        "5",
+        "Total",
+        "Fixed",
+        "30",
+        "0",
+        "0.876",
+        "0.129",
+        "5.53",
+        "0.121"
+      ]
+    },
+    {
+      "cells": [
+        "6",
+        "Per axis",
+        "Adaptive",
+        "27",
+        "3",
+        "0.985",
+        "0.078",
+        "8.91",
+        "0.191"
+      ]
+    },
+    {
+      "cells": [
+        "6",
+        "Per axis",
+        "Fixed",
+        "30",
+        "0",
+        "0.955",
+        "0.131",
+        "8.72",
+        "0.154"
+      ]
+    },
+    {
+      "cells": [
+        "6",
+        "Total",
+        "Adaptive",
+        "27",
+        "3",
+        "0.810",
+        "0.105",
+        "5.80",
+        "0.205"
+      ]
+    },
+    {
+      "cells": [
+        "6",
+        "Total",
+        "Fixed",
+        "30",
+        "0",
+        "0.978",
+        "0.083",
+        "5.83",
+        "0.177"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/sensors-1": [
+    {
+      "latex": "\\begin{tabular}{llrrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Instrument",
+        "Policy",
+        "Systems",
+        "F1",
+        "NRMSE",
+        "Cross NRMSE"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "Clean",
+        "Fixed",
+        "15",
+        "0.993",
+        "0.095",
+        "0.104"
+      ]
+    },
+    {
+      "cells": [
+        "Clean",
+        "Adaptive",
+        "15",
+        "1.000",
+        "0.094",
+        "0.104"
+      ]
+    },
+    {
+      "cells": [
+        "Primary",
+        "Fixed",
+        "15",
+        "0.993",
+        "0.094",
+        "0.104"
+      ]
+    },
+    {
+      "cells": [
+        "Primary",
+        "Adaptive",
+        "15",
+        "1.000",
+        "0.093",
+        "0.121"
+      ]
+    },
+    {
+      "cells": [
+        "Stress",
+        "Fixed",
+        "15",
+        "0.892",
+        "0.268",
+        "0.310"
+      ]
+    },
+    {
+      "cells": [
+        "Stress",
+        "Adaptive",
+        "15",
+        "0.922",
+        "0.268",
+        "0.343"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ],
+  "paper-c/threshold_sensitivity-1": [
+    {
+      "latex": "\\begin{tabular}{rrrrr}"
+    },
+    {
+      "latex": "\\toprule"
+    },
+    {
+      "cells": [
+        "Threshold",
+        "Pooled F1 gain",
+        "4-DoF F1 gain",
+        "4-DoF fixed exact",
+        "4-DoF adaptive exact"
+      ]
+    },
+    {
+      "latex": "\\midrule"
+    },
+    {
+      "cells": [
+        "40\\%",
+        "+0.03279",
+        "+0.06505",
+        "29/50",
+        "46/50"
+      ]
+    },
+    {
+      "cells": [
+        "50\\%",
+        "+0.02299",
+        "+0.05231",
+        "30/50",
+        "47/50"
+      ]
+    },
+    {
+      "cells": [
+        "60\\%",
+        "+0.01657",
+        "+0.03305",
+        "33/50",
+        "47/50"
+      ]
+    },
+    {
+      "cells": [
+        "70\\%",
+        "+0.01724",
+        "+0.03505",
+        "32/50",
+        "47/50"
+      ]
+    },
+    {
+      "cells": [
+        "80\\%",
+        "+0.01148",
+        "+0.03444",
+        "33/50",
+        "46/50"
+      ]
+    },
+    {
+      "cells": [
+        "100\\%",
+        "+0.01064",
+        "+0.03527",
+        "30/50",
+        "39/50"
+      ]
+    },
+    {
+      "latex": "\\bottomrule"
+    },
+    {
+      "latex": "\\end{tabular}"
+    }
+  ]
+}

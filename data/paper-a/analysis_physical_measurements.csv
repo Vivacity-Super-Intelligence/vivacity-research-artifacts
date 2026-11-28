@@ -1,0 +1,199 @@
+task,effort,key,metric,selected_denominator,n,mean,median,p25,p75,min,max
+system_identification,all,prediction_rmse_m,Held-out final RMSE (m),100,100,0.0027413655961004532,0.002021426021499637,0.0015892586275055042,0.003494592865459261,0.0011872380754227166,0.03601367647009895
+system_identification,all,prediction_mae_m,Held-out final MAE (m),100,100,0.002152533354755084,0.0017260076719647797,0.0011289864668864325,0.00280688536629596,0.000850905406077864,0.030784852798469382
+system_identification,all,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),100,100,43.71399720514261,42.875125732173075,34.92067120867945,52.84132163750281,1.1872380754227168,98.47738969443449
+system_identification,all,heldout_improvement_mm,Initial minus final held-out RMSE (mm),100,100,40.97263160904215,38.53168798983795,32.899245187179815,50.81989561600317,-33.40831932581705,94.98279682897522
+system_identification,all,diagnostic_bin_accuracy,Correct-bit fraction per run,100,100,0.505,0.5,0.0,1.0,0.0,1.0
+system_identification,all,realized_information_bits,Realized catalog information (bits),100,100,1.96,2.0,2.0,2.0,1.0,2.0
+system_identification,all,parameter_mae_scaled,Scaled parameter MAE,100,100,0.042792969176442264,0.0300212577800365,0.02542818557733106,0.032413466669656645,0.016401926178822374,0.7466879244467032
+system_identification,low,prediction_rmse_m,Held-out final RMSE (m),20,20,0.002105154880280163,0.002021426021499637,0.0014887534894848073,0.002545981929119695,0.0011872380754227166,0.003494592865459261
+system_identification,low,prediction_mae_m,Held-out final MAE (m),20,20,0.0016488091970316675,0.0016336267616796896,0.0010594662016842904,0.001996227095547575,0.000850905406077864,0.00280688536629596
+system_identification,low,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),20,20,39.738431690425905,39.4150708082245,2.229778283673173,55.85290521922783,1.1872380754227168,98.47738969443449
+system_identification,low,heldout_improvement_mm,Initial minus final held-out RMSE (mm),20,20,37.633276810145745,38.22783273280178,0.6405196561676688,53.463187486738285,0.0,94.98279682897522
+system_identification,low,diagnostic_bin_accuracy,Correct-bit fraction per run,20,20,0.5,0.5,0.0,1.0,0.0,1.0
+system_identification,low,realized_information_bits,Realized catalog information (bits),20,20,1.9,2.0,2.0,2.0,1.0,2.0
+system_identification,low,parameter_mae_scaled,Scaled parameter MAE,20,20,0.05106620905146165,0.0300212577800365,0.02542818557733106,0.032413466669656645,0.016401926178822374,0.5164019261788224
+system_identification,medium,prediction_rmse_m,Held-out final RMSE (m),20,20,0.003699083077703764,0.0018053423245025706,0.0014887534894848073,0.002389717732489543,0.0011872380754227166,0.03601367647009895
+system_identification,medium,prediction_mae_m,Held-out final MAE (m),20,20,0.00302709459941493,0.0014274970694256061,0.0010594662016842904,0.001996227095547575,0.000850905406077864,0.030784852798469382
+system_identification,medium,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),20,20,43.38311610534633,46.03132539908549,34.92067120867945,55.85111544302956,1.1872380754227168,97.91715380007305
+system_identification,medium,heldout_improvement_mm,Initial minus final held-out RMSE (mm),20,20,39.68403302764257,41.47586308255145,32.833902234503476,46.18101713084384,0.0,94.4225609346138
+system_identification,medium,diagnostic_bin_accuracy,Correct-bit fraction per run,20,20,0.55,0.5,0.375,1.0,0.0,1.0
+system_identification,medium,realized_information_bits,Realized catalog information (bits),20,20,2.0,2.0,2.0,2.0,2.0,2.0
+system_identification,medium,parameter_mae_scaled,Scaled parameter MAE,20,20,0.036366676343031396,0.0300212577800365,0.023171620727703887,0.032413466669656645,0.016401926178822374,0.2314375314087261
+system_identification,high,prediction_rmse_m,Held-out final RMSE (m),20,20,0.002085916261283927,0.0019332159626240428,0.0014887534894848073,0.002389717732489543,0.0011872380754227166,0.003494592865459261
+system_identification,high,prediction_mae_m,Held-out final MAE (m),20,20,0.0016361185096081272,0.0015067198874442866,0.0010594662016842904,0.001996227095547575,0.000850905406077864,0.00280688536629596
+system_identification,high,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),20,20,44.544116770614856,42.97145449761179,36.62993223642506,46.66797548872488,16.54849093987694,64.88049685960982
+system_identification,high,heldout_improvement_mm,Initial minus final held-out RMSE (mm),20,20,42.45820050933093,41.4553325080262,34.60850621492543,45.17922199924007,13.053898074417681,61.38590399415056
+system_identification,high,diagnostic_bin_accuracy,Correct-bit fraction per run,20,20,0.475,0.5,0.0,0.625,0.0,1.0
+system_identification,high,realized_information_bits,Realized catalog information (bits),20,20,1.95,2.0,2.0,2.0,1.0,2.0
+system_identification,high,parameter_mae_scaled,Scaled parameter MAE,20,20,0.038566209051461645,0.0300212577800365,0.02542818557733106,0.032413466669656645,0.016401926178822374,0.26640192617882236
+system_identification,xhigh,prediction_rmse_m,Held-out final RMSE (m),20,20,0.003743544863762632,0.002021426021499637,0.0015892586275055042,0.003494592865459261,0.0011872380754227166,0.03459555740123976
+system_identification,xhigh,prediction_mae_m,Held-out final MAE (m),20,20,0.002822448239914436,0.0017260076719647797,0.0011289864668864325,0.00280688536629596,0.000850905406077864,0.024735945648241404
+system_identification,xhigh,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),20,20,44.493892270465196,42.97145449761179,34.92067120867945,50.88811141237463,1.1872380754227168,64.89710254083796
+system_identification,xhigh,heldout_improvement_mm,Initial minus final held-out RMSE (mm),20,20,40.750347406702566,41.583206146147674,32.899245187179815,48.82251922538069,-33.40831932581705,61.4025096753787
+system_identification,xhigh,diagnostic_bin_accuracy,Correct-bit fraction per run,20,20,0.5,0.5,0.0,1.0,0.0,1.0
+system_identification,xhigh,realized_information_bits,Realized catalog information (bits),20,20,1.95,2.0,2.0,2.0,1.0,2.0
+system_identification,xhigh,parameter_mae_scaled,Scaled parameter MAE,20,20,0.061899542384794976,0.02772472167868378,0.023171620727703887,0.032413466669656645,0.016401926178822374,0.7466879244467032
+system_identification,max,prediction_rmse_m,Held-out final RMSE (m),20,20,0.0020731288974717797,0.0018053423245025706,0.0014887534894848073,0.002389717732489543,0.0011872380754227166,0.003494592865459261
+system_identification,max,prediction_mae_m,Held-out final MAE (m),20,20,0.001628196227806259,0.0014274970694256061,0.0010594662016842904,0.001996227095547575,0.000850905406077864,0.00280688536629596
+system_identification,max,initial_estimate_heldout_rmse_mm,Held-out initial RMSE (mm),20,20,46.410429188860746,42.96044019945427,38.20159698479858,50.88811141237463,34.92067120867945,64.88049685960982
+system_identification,max,heldout_improvement_mm,Initial minus final held-out RMSE (mm),20,20,44.33730029138897,41.572191847990155,36.805811922856634,48.82251922538069,32.899245187179815,61.38590399415056
+system_identification,max,diagnostic_bin_accuracy,Correct-bit fraction per run,20,20,0.5,0.5,0.375,0.625,0.0,1.0
+system_identification,max,realized_information_bits,Realized catalog information (bits),20,20,2.0,2.0,2.0,2.0,2.0,2.0
+system_identification,max,parameter_mae_scaled,Scaled parameter MAE,20,20,0.026066209051461644,0.02772472167868378,0.023171620727703887,0.030619310002441537,0.016401926178822374,0.032413466669656645
+precision_reaching,all,final_position_error_m,Final position error (m),100,100,1.1315539097899684e-06,1.6950627847216223e-09,5.49456149270079e-11,3.9136131022851744e-08,6.668562245034628e-16,8.008518639960085e-05
+precision_reaching,all,max_trajectory_deviation_m,Maximum path deviation (m),100,100,0.0051735572337672465,0.0018403340330517292,0.0005824128922326042,0.005161217155599478,9.573637874456558e-05,0.04954908247838065
+precision_reaching,all,adaptation_primary_error_reduction_mm,First minus second replay error (mm),100,100,32.33857934395169,33.63774509061425,30.7377374917463,38.03339617616787,-5.353517921484835,46.439939167690085
+precision_reaching,all,adaptation_changed_actions,Changed actions,100,100,0.97,1.0,1.0,1.0,0.0,1.0
+precision_reaching,all,adaptation_recovered_after_failure,"Failed first, passed second",100,100,0.94,1.0,1.0,1.0,0.0,1.0
+precision_reaching,all,track_c_first_attempt_success,First within-session replay passes,100,100,0.0,0.0,0.0,0.0,0.0,0.0
+precision_reaching,low,final_position_error_m,Final position error (m),20,20,1.1468781181585756e-06,1.1189620892519275e-07,8.076917343456691e-09,3.4108707477116274e-07,1.942989519620942e-10,1.535635666988836e-05
+precision_reaching,low,max_trajectory_deviation_m,Maximum path deviation (m),20,20,0.011380628048976368,0.005444781855897824,0.003517801069254845,0.00859233552881519,0.0015423607314225423,0.0444083207272404
+precision_reaching,low,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,26.063449902149017,30.76172348494009,23.57249651212981,34.85930069263017,-0.019963873602243942,43.51043130786572
+precision_reaching,low,adaptation_changed_actions,Changed actions,20,20,0.85,1.0,1.0,1.0,0.0,1.0
+precision_reaching,low,adaptation_recovered_after_failure,"Failed first, passed second",20,20,0.8,1.0,1.0,1.0,0.0,1.0
+precision_reaching,low,track_c_first_attempt_success,First within-session replay passes,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+precision_reaching,medium,final_position_error_m,Final position error (m),20,20,6.117199312410282e-08,4.5223659398641795e-09,3.928593531175874e-10,3.2955795415134075e-08,7.94062579304606e-13,5.055529290077301e-07
+precision_reaching,medium,max_trajectory_deviation_m,Maximum path deviation (m),20,20,0.005950100136143749,0.0021360411966018108,0.0010765342272540399,0.004220096127019697,0.0003490860571817656,0.04954908247838065
+precision_reaching,medium,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,32.162519955270284,34.71832317514264,30.910112440750662,37.71080804340032,-5.353517921484835,46.439939167690085
+precision_reaching,medium,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,medium,adaptation_recovered_after_failure,"Failed first, passed second",20,20,0.95,1.0,1.0,1.0,0.0,1.0
+precision_reaching,medium,track_c_first_attempt_success,First within-session replay passes,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+precision_reaching,high,final_position_error_m,Final position error (m),20,20,3.782099801931883e-07,4.817331121740955e-10,2.5741279694897897e-11,2.377247870438282e-09,1.1428475887495247e-13,6.511362494233053e-06
+precision_reaching,high,max_trajectory_deviation_m,Maximum path deviation (m),20,20,0.0036253048671496544,0.0007834713144050374,0.00047394633405548997,0.002936087542796085,0.0002605560026507876,0.02390639436342811
+precision_reaching,high,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,34.171169929583435,34.22528303698997,31.40977932050084,38.7077017200478,18.632309476667977,43.92266369245976
+precision_reaching,high,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,high,adaptation_recovered_after_failure,"Failed first, passed second",20,20,0.95,1.0,1.0,1.0,0.0,1.0
+precision_reaching,high,track_c_first_attempt_success,First within-session replay passes,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+precision_reaching,xhigh,final_position_error_m,Final position error (m),20,20,4.044984387576479e-06,1.3905973996716092e-10,7.101561473551364e-12,3.081403679397203e-08,7.31847742043446e-16,8.008518639960085e-05
+precision_reaching,xhigh,max_trajectory_deviation_m,Maximum path deviation (m),20,20,0.002821764934842494,0.001119426470313621,0.00039893046339858115,0.0024442197068841437,9.573637874456558e-05,0.013662825460320589
+precision_reaching,xhigh,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,33.69922065414398,33.73124696382871,30.975953068321843,38.036832639958206,20.301617275328233,42.70081456705842
+precision_reaching,xhigh,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,xhigh,adaptation_recovered_after_failure,"Failed first, passed second",20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,xhigh,track_c_first_attempt_success,First within-session replay passes,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+precision_reaching,max,final_position_error_m,Final position error (m),20,20,2.6525069897496417e-08,5.847063202245502e-11,8.424035522665757e-12,1.7735717404074803e-09,6.668562245034628e-16,3.9104416431973313e-07
+precision_reaching,max,max_trajectory_deviation_m,Maximum path deviation (m),20,20,0.0020899881817239667,0.0010446948097464132,0.0004358891597951282,0.0022468387608397247,0.00011819439544605737,0.012443543231229221
+precision_reaching,max,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,35.59653627861175,34.099850211677854,32.337612373680095,37.62662678801168,23.306255596433946,46.314054049530014
+precision_reaching,max,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,max,adaptation_recovered_after_failure,"Failed first, passed second",20,20,1.0,1.0,1.0,1.0,1.0,1.0
+precision_reaching,max,track_c_first_attempt_success,First within-session replay passes,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+robust_pick_and_place,all,placement_error_m,Placement error (m),100,100,0.023348764072683038,9.220140421518087e-05,9.180702515793136e-06,0.0006226588601505826,8.048452629766825e-07,0.40815935637573975
+robust_pick_and_place,all,grasp_complete,Contact-supported grasp,100,100,0.94,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,all,adaptation_primary_error_reduction_mm,First minus second replay error (mm),100,100,334.09672253535615,0.44869891004938367,0.00041523474802891106,34.70760596553123,-289.1741908034075,27745.368109100586
+robust_pick_and_place,all,adaptation_changed_actions,Changed actions,100,100,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,all,adaptation_recovered_after_failure,"Failed first, passed second",100,32,0.6875,1.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,all,track_c_first_attempt_success,First within-session replay passes,100,100,0.68,1.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,low,placement_error_m,Placement error (m),20,20,0.04591304166914409,0.000838939736222274,0.00026883325450180863,0.014890881768830173,4.069391553951163e-06,0.3064277509532928
+robust_pick_and_place,low,grasp_complete,Contact-supported grasp,20,20,0.9,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,low,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,99.21248809948511,22.278683979003276,0.712417639284705,261.6228167798415,-289.1741908034075,407.8874680656209
+robust_pick_and_place,low,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,low,adaptation_recovered_after_failure,"Failed first, passed second",20,12,0.5833333333333334,1.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,low,track_c_first_attempt_success,First within-session replay passes,20,20,0.4,0.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,medium,placement_error_m,Placement error (m),20,20,0.03212403474307023,0.00012466925976387046,1.1907827479353345e-05,0.0007202594577360676,8.048452629766825e-07,0.40815935637573975
+robust_pick_and_place,medium,grasp_complete,Contact-supported grasp,20,20,0.95,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,medium,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,54.96780318343862,2.7357323966483227,0.0896007058500932,43.88107046844716,-190.5050902777908,413.8305696227648
+robust_pick_and_place,medium,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,medium,adaptation_recovered_after_failure,"Failed first, passed second",20,7,0.7142857142857143,1.0,0.5,1.0,0.0,1.0
+robust_pick_and_place,medium,track_c_first_attempt_success,First within-session replay passes,20,20,0.65,1.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,high,placement_error_m,Placement error (m),20,20,0.03713618511950419,6.79817777702207e-05,5.748977220683805e-06,0.0003566337198352025,3.976627290254793e-06,0.3992832975601453
+robust_pick_and_place,high,grasp_complete,Contact-supported grasp,20,20,0.95,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,high,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,1419.6747469648785,0.352548088494423,-3.0654798092671453e-05,3.692125030835621,-0.022335486882059045,27745.368109100586
+robust_pick_and_place,high,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,high,adaptation_recovered_after_failure,"Failed first, passed second",20,6,0.5,0.5,0.0,1.0,0.0,1.0
+robust_pick_and_place,high,track_c_first_attempt_success,First within-session replay passes,20,20,0.7,1.0,0.0,1.0,0.0,1.0
+robust_pick_and_place,xhigh,placement_error_m,Placement error (m),20,20,0.0013005278342327082,4.829525540571421e-05,1.6770855182909287e-05,0.00022876229495577072,4.071614043455912e-06,0.017528854743285683
+robust_pick_and_place,xhigh,grasp_complete,Contact-supported grasp,20,20,0.9,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,xhigh,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,49.92458343514279,0.02229749132888864,-0.0005587802103665556,3.82065289790652,-0.33328736403139175,407.5781555174717
+robust_pick_and_place,xhigh,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,xhigh,adaptation_recovered_after_failure,"Failed first, passed second",20,3,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,xhigh,track_c_first_attempt_success,First within-session replay passes,20,20,0.85,1.0,1.0,1.0,0.0,1.0
+robust_pick_and_place,max,placement_error_m,Placement error (m),20,20,0.0002700309974639576,2.1733058401672448e-05,4.459317974251714e-06,0.00011359461359286087,2.2329374894033425e-06,0.002042618260145228
+robust_pick_and_place,max,grasp_complete,Contact-supported grasp,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,max,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,46.70399099383586,0.07545725729931665,0.00359277404021741,1.4829085040071759,-0.1572535601450723,399.02800265288823
+robust_pick_and_place,max,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,max,adaptation_recovered_after_failure,"Failed first, passed second",20,4,1.0,1.0,1.0,1.0,1.0,1.0
+robust_pick_and_place,max,track_c_first_attempt_success,First within-session replay passes,20,20,0.8,1.0,1.0,1.0,0.0,1.0
+contact_alignment,all,insertion_depth_m,Insertion depth (m),100,100,0.06695667879903909,0.06800059002563173,0.06800041580261552,0.06800086970846185,1.1957749303306842e-05,0.06800211017850372
+contact_alignment,all,lateral_error_m,Lateral error (m),100,100,0.001085677725871221,5.343567440292463e-06,3.8720542559624106e-07,0.000366737569415042,4.080338149899054e-08,0.04033070336623598
+contact_alignment,all,peak_fixture_normal_force_n,Peak fixture force (N),100,100,9.74799512238195,4.55283104069296,3.5359993506866725,7.727910290987553,0.0,270.5511521015921
+contact_alignment,all,adaptation_primary_error_reduction_mm,First minus second replay error (mm),100,100,1.5808047554222304,1.0396290617105459e-05,-1.8928375480940365e-06,4.119295531448451,-9.396540584218616,21.68658184875203
+contact_alignment,all,adaptation_changed_actions,Changed actions,100,100,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,all,adaptation_recovered_after_failure,"Failed first, passed second",100,49,0.8571428571428571,1.0,1.0,1.0,0.0,1.0
+contact_alignment,all,track_c_first_attempt_success,First within-session replay passes,100,100,0.51,1.0,0.0,1.0,0.0,1.0
+contact_alignment,low,insertion_depth_m,Insertion depth (m),20,20,0.06278058817501327,0.06800049462883598,0.06800025186774815,0.06800084113081259,1.1957749303306842e-05,0.06800147506050794
+contact_alignment,low,lateral_error_m,Lateral error (m),20,20,0.0037765693899472225,0.0003819602873744254,6.158336640804332e-05,0.0015085713376119256,3.401394018271923e-06,0.04033070336623598
+contact_alignment,low,peak_fixture_normal_force_n,Peak fixture force (N),20,20,29.16595061251774,7.620186923980909,4.098765290420525,11.764208785666456,0.0,270.5511521015921
+contact_alignment,low,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,2.9260023342804997,3.6453143012236637,8.1795756981469e-06,5.022694730138416,-9.396540584218616,21.68658184875203
+contact_alignment,low,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,low,adaptation_recovered_after_failure,"Failed first, passed second",20,19,0.7894736842105263,1.0,1.0,1.0,0.0,1.0
+contact_alignment,low,track_c_first_attempt_success,First within-session replay passes,20,20,0.05,0.0,0.0,0.0,0.0,1.0
+contact_alignment,medium,insertion_depth_m,Insertion depth (m),20,20,0.06800068341739118,0.06800057221428871,0.06800043009134968,0.06800091605452889,0.06800014750613792,0.068001406789263
+contact_alignment,medium,lateral_error_m,Lateral error (m),20,20,0.000565225577221728,7.189096538211256e-06,2.2141088708106337e-06,4.179768574074602e-05,1.1084287640645672e-07,0.004416173452492404
+contact_alignment,medium,peak_fixture_normal_force_n,Peak fixture force (N),20,20,5.869700855179308,6.053963350977138,3.9005161915898015,7.732131359148232,0.44877654572986414,10.090153881849892
+contact_alignment,medium,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,3.0530694839212087,3.936838015896372,2.292177804180411e-06,5.289393078650372,-0.0018082318281524327,7.072587620850185
+contact_alignment,medium,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,medium,adaptation_recovered_after_failure,"Failed first, passed second",20,13,0.9230769230769231,1.0,1.0,1.0,0.0,1.0
+contact_alignment,medium,track_c_first_attempt_success,First within-session replay passes,20,20,0.35,0.0,0.0,1.0,0.0,1.0
+contact_alignment,high,insertion_depth_m,Insertion depth (m),20,20,0.06800064131821097,0.06800059002534659,0.06800044060288557,0.06800070339579128,0.06800027720150707,0.06800152198773421
+contact_alignment,high,lateral_error_m,Lateral error (m),20,20,0.0005286895036478179,5.293777922107942e-06,2.693043160463917e-07,1.626154680136926e-05,5.6554237559776875e-08,0.004783179076988686
+contact_alignment,high,peak_fixture_normal_force_n,Peak fixture force (N),20,20,4.821667832043053,3.975204334629322,3.5359993506866725,7.1614985511748035,0.897836046322809,9.439564944615974
+contact_alignment,high,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,0.5000350591454041,3.115289790565629e-06,-2.781899395247519e-06,1.1526760774383882e-05,-0.0001503832158588703,5.0012655336996765
+contact_alignment,high,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,high,adaptation_recovered_after_failure,"Failed first, passed second",20,7,0.8571428571428571,1.0,1.0,1.0,0.0,1.0
+contact_alignment,high,track_c_first_attempt_success,First within-session replay passes,20,20,0.65,1.0,0.0,1.0,0.0,1.0
+contact_alignment,xhigh,insertion_depth_m,Insertion depth (m),20,20,0.06800065315331305,0.06800067783895161,0.06800039977642364,0.06800088503767679,0.06799999999999988,0.06800130456196778
+contact_alignment,xhigh,lateral_error_m,Lateral error (m),20,20,0.00022499181592591764,1.4729431322953e-06,3.668231246027181e-07,5.195995506301324e-06,4.080338149899054e-08,0.0019448375915902631
+contact_alignment,xhigh,peak_fixture_normal_force_n,Peak fixture force (N),20,20,4.196950184190952,3.9814829614702747,2.399727799983367,5.71193796149743,0.0,9.445897648454707
+contact_alignment,xhigh,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,0.9946634404999715,1.4233736561925192e-05,7.381708537461871e-06,0.0003179810087469335,-2.8762273307360398e-06,7.0716951105839625
+contact_alignment,xhigh,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,xhigh,adaptation_recovered_after_failure,"Failed first, passed second",20,7,0.8571428571428571,1.0,1.0,1.0,0.0,1.0
+contact_alignment,xhigh,track_c_first_attempt_success,First within-session replay passes,20,20,0.65,1.0,0.0,1.0,0.0,1.0
+contact_alignment,max,insertion_depth_m,Insertion depth (m),20,20,0.06800082793126697,0.06800083160520094,0.06800058111980503,0.06800088069333861,0.06800035169796752,0.06800211017850372
+contact_alignment,max,lateral_error_m,Lateral error (m),20,20,0.00033291234261341885,3.138300136945573e-07,1.600374582079699e-07,1.7953836129178325e-06,4.137000344755231e-08,0.0031259640224205617
+contact_alignment,max,peak_fixture_normal_force_n,Peak fixture force (N),20,20,4.685706127978696,4.0013758265917545,1.7694509499005207,7.077841534217293,1.2797986150903955,10.838136523011466
+contact_alignment,max,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,0.43025345926406805,-1.3788407818827503e-06,-5.0006884287827815e-06,1.6000628694647987e-05,-1.768665474544501e-05,5.713057189574483
+contact_alignment,max,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,max,adaptation_recovered_after_failure,"Failed first, passed second",20,3,1.0,1.0,1.0,1.0,1.0,1.0
+contact_alignment,max,track_c_first_attempt_success,First within-session replay passes,20,20,0.85,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,all,fault_detected,Timely correct-axis detection,100,100,0.92,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,all,detection_latency_s,Detection time from onset (s),100,92,0.04471739130434783,0.008,0.008,0.0305,0.0,0.708
+fault_detection_and_recovery,all,recovery_time_s,Recovery time from onset (s),100,91,0.3445934065934066,0.218,0.218,0.253,0.20800000000000002,1.688
+fault_detection_and_recovery,all,adaptation_primary_error_reduction_mm,First minus second replay error (mm),100,100,19.207806112739217,0.3145408957441337,0.0282580227980998,24.377111215875654,-41.08133602579158,103.10492086080696
+fault_detection_and_recovery,all,adaptation_changed_actions,Changed actions,100,100,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,all,adaptation_recovered_after_failure,"Failed first, passed second",100,55,0.8363636363636363,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,all,track_c_first_attempt_success,First within-session replay passes,100,100,0.45,0.0,0.0,1.0,0.0,1.0
+fault_detection_and_recovery,low,fault_detected,Timely correct-axis detection,20,20,0.85,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,low,detection_latency_s,Detection time from onset (s),20,17,0.08917647058823529,0.038,0.018000000000000002,0.088,0.008,0.708
+fault_detection_and_recovery,low,recovery_time_s,Recovery time from onset (s),20,16,0.3855,0.278,0.23550000000000001,0.41550000000000004,0.218,1.268
+fault_detection_and_recovery,low,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,49.24530238005573,68.07155740623381,11.893803323439297,73.69665344363774,-41.08133602579158,90.06323927800817
+fault_detection_and_recovery,low,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,low,adaptation_recovered_after_failure,"Failed first, passed second",20,19,0.7894736842105263,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,low,track_c_first_attempt_success,First within-session replay passes,20,20,0.05,0.0,0.0,0.0,0.0,1.0
+fault_detection_and_recovery,medium,fault_detected,Timely correct-axis detection,20,20,0.85,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,medium,detection_latency_s,Detection time from onset (s),20,17,0.02447058823529412,0.008,0.008,0.018000000000000002,0.008,0.20800000000000002
+fault_detection_and_recovery,medium,recovery_time_s,Recovery time from onset (s),20,17,0.2868235294117647,0.218,0.218,0.228,0.218,1.228
+fault_detection_and_recovery,medium,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,33.069712264008274,3.8106162075723766,0.46675838717808216,74.84131876062295,0.010073876343586372,103.10492086080696
+fault_detection_and_recovery,medium,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,medium,adaptation_recovered_after_failure,"Failed first, passed second",20,14,0.7857142857142857,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,medium,track_c_first_attempt_success,First within-session replay passes,20,20,0.3,0.0,0.0,1.0,0.0,1.0
+fault_detection_and_recovery,high,fault_detected,Timely correct-axis detection,20,20,0.95,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,high,detection_latency_s,Detection time from onset (s),20,19,0.039578947368421054,0.008,0.008,0.018000000000000002,0.008,0.338
+fault_detection_and_recovery,high,recovery_time_s,Recovery time from onset (s),20,19,0.36273684210526314,0.218,0.218,0.228,0.218,1.438
+fault_detection_and_recovery,high,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,8.772385354804495,0.2091405480201723,0.06738103218020917,1.1625096174472571,0.004488469572960785,92.18593619642199
+fault_detection_and_recovery,high,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,high,adaptation_recovered_after_failure,"Failed first, passed second",20,8,0.875,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,high,track_c_first_attempt_success,First within-session replay passes,20,20,0.6,1.0,0.0,1.0,0.0,1.0
+fault_detection_and_recovery,xhigh,fault_detected,Timely correct-axis detection,20,20,0.95,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,xhigh,detection_latency_s,Detection time from onset (s),20,19,0.05094736842105263,0.008,0.008,0.008,0.0,0.638
+fault_detection_and_recovery,xhigh,recovery_time_s,Recovery time from onset (s),20,19,0.3385263157894737,0.218,0.218,0.218,0.20800000000000002,1.688
+fault_detection_and_recovery,xhigh,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,1.0204491004680274,0.018734126408084806,0.004621049868645463,0.18163659624229403,-0.32311572621160356,10.332025151710846
+fault_detection_and_recovery,xhigh,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,xhigh,adaptation_recovered_after_failure,"Failed first, passed second",20,9,0.8888888888888888,1.0,1.0,1.0,0.0,1.0
+fault_detection_and_recovery,xhigh,track_c_first_attempt_success,First within-session replay passes,20,20,0.55,1.0,0.0,1.0,0.0,1.0
+fault_detection_and_recovery,max,fault_detected,Timely correct-axis detection,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,max,detection_latency_s,Detection time from onset (s),20,20,0.0231,0.008,0.008,0.008,0.0,0.138
+fault_detection_and_recovery,max,recovery_time_s,Recovery time from onset (s),20,20,0.3495,0.218,0.218,0.218,0.20800000000000002,1.038
+fault_detection_and_recovery,max,adaptation_primary_error_reduction_mm,First minus second replay error (mm),20,20,3.9311814643595584,0.04210155019777548,0.015429552787013004,0.1629272690020926,3.467024636816949e-05,73.84091558892692
+fault_detection_and_recovery,max,adaptation_changed_actions,Changed actions,20,20,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,max,adaptation_recovered_after_failure,"Failed first, passed second",20,5,1.0,1.0,1.0,1.0,1.0,1.0
+fault_detection_and_recovery,max,track_c_first_attempt_success,First within-session replay passes,20,20,0.75,1.0,0.75,1.0,0.0,1.0

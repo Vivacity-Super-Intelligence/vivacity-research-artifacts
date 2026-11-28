@@ -1,0 +1,242 @@
+{
+  "pooled": {
+    "planned_systems": 130,
+    "failed_or_missing_arms": 0,
+    "condition": "common estimator; positive favors adaptive",
+    "endpoints": {
+      "macro_f1": {
+        "paired_effect": 0.01657239057239058,
+        "ci95": [
+          0.003161279461279468,
+          0.030577525252525235
+        ],
+        "unadjusted_p": 0.03300051133686409,
+        "df": 35.247366119959544,
+        "pairs": 130,
+        "group_sizes": {
+          "2-independent": 8,
+          "2-stiffness": 8,
+          "2-damping": 8,
+          "2-mixed": 8,
+          "2-nonlinear": 8,
+          "3-independent": 8,
+          "3-stiffness": 8,
+          "3-damping": 8,
+          "3-mixed": 8,
+          "3-nonlinear": 8,
+          "4-independent": 10,
+          "4-stiffness": 10,
+          "4-damping": 10,
+          "4-mixed": 10,
+          "4-nonlinear": 10
+        },
+        "better_tied_worse": [
+          20,
+          107,
+          3
+        ],
+        "median_pair": 0.0,
+        "holm_p": 0.03300051133686409
+      },
+      "nrmse": {
+        "paired_effect": 0.00778916575803207,
+        "ci95": [
+          0.004944717145894232,
+          0.010911343420825522
+        ],
+        "unadjusted_p": 0.00015542417588930492,
+        "df": 17.588581344569167,
+        "pairs": 130,
+        "group_sizes": {
+          "2-independent": 8,
+          "2-stiffness": 8,
+          "2-damping": 8,
+          "2-mixed": 8,
+          "2-nonlinear": 8,
+          "3-independent": 8,
+          "3-stiffness": 8,
+          "3-damping": 8,
+          "3-mixed": 8,
+          "3-nonlinear": 8,
+          "4-independent": 10,
+          "4-stiffness": 10,
+          "4-damping": 10,
+          "4-mixed": 10,
+          "4-nonlinear": 10
+        },
+        "better_tied_worse": [
+          84,
+          0,
+          46
+        ],
+        "median_pair": 0.0018463106363715287,
+        "holm_p": 0.00031084835177860984
+      }
+    }
+  },
+  "by_tier": {
+    "2": {
+      "planned_systems": 40,
+      "failed_or_missing_arms": 0,
+      "condition": "common estimator; positive favors adaptive",
+      "endpoints": {
+        "macro_f1": {
+          "paired_effect": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "unadjusted_p": null,
+          "df": null,
+          "pairs": 40,
+          "group_sizes": {
+            "2-independent": 8,
+            "2-stiffness": 8,
+            "2-damping": 8,
+            "2-mixed": 8,
+            "2-nonlinear": 8
+          },
+          "better_tied_worse": [
+            0,
+            40,
+            0
+          ],
+          "median_pair": 0.0
+        },
+        "nrmse": {
+          "paired_effect": 0.0005541430719739615,
+          "ci95": [
+            -0.00021646035926497562,
+            0.0013603123068295574
+          ],
+          "unadjusted_p": 0.211073394958264,
+          "df": 21.36812105975371,
+          "pairs": 40,
+          "group_sizes": {
+            "2-independent": 8,
+            "2-stiffness": 8,
+            "2-damping": 8,
+            "2-mixed": 8,
+            "2-nonlinear": 8
+          },
+          "better_tied_worse": [
+            19,
+            0,
+            21
+          ],
+          "median_pair": -8.140336735568826e-05
+        }
+      }
+    },
+    "3": {
+      "planned_systems": 40,
+      "failed_or_missing_arms": 0,
+      "condition": "common estimator; positive favors adaptive",
+      "endpoints": {
+        "macro_f1": {
+          "paired_effect": 0.01666666666666667,
+          "ci95": [
+            -0.008333333333333335,
+            0.05
+          ],
+          "unadjusted_p": 0.3346217265404884,
+          "df": 13.720000000000002,
+          "pairs": 40,
+          "group_sizes": {
+            "3-independent": 8,
+            "3-stiffness": 8,
+            "3-damping": 8,
+            "3-mixed": 8,
+            "3-nonlinear": 8
+          },
+          "better_tied_worse": [
+            3,
+            36,
+            1
+          ],
+          "median_pair": 0.0,
+          "holm_p": 0.6692434530809768
+        },
+        "nrmse": {
+          "paired_effect": 0.00030473995910411595,
+          "ci95": [
+            -0.0009164015600674971,
+            0.0015207586887197504
+          ],
+          "unadjusted_p": 0.6469435851089363,
+          "df": 34.127472274592414,
+          "pairs": 40,
+          "group_sizes": {
+            "3-independent": 8,
+            "3-stiffness": 8,
+            "3-damping": 8,
+            "3-mixed": 8,
+            "3-nonlinear": 8
+          },
+          "better_tied_worse": [
+            23,
+            0,
+            17
+          ],
+          "median_pair": 0.0006699983340603399,
+          "holm_p": 0.6692434530809768
+        }
+      }
+    },
+    "4": {
+      "planned_systems": 50,
+      "failed_or_missing_arms": 0,
+      "condition": "common estimator; positive favors adaptive",
+      "endpoints": {
+        "macro_f1": {
+          "paired_effect": 0.033050505050505066,
+          "ci95": [
+            0.005655555555555565,
+            0.06165656565656567
+          ],
+          "unadjusted_p": 0.034324914903833714,
+          "df": 32.9903845201478,
+          "pairs": 50,
+          "group_sizes": {
+            "4-independent": 10,
+            "4-stiffness": 10,
+            "4-damping": 10,
+            "4-mixed": 10,
+            "4-nonlinear": 10
+          },
+          "better_tied_worse": [
+            17,
+            31,
+            2
+          ],
+          "median_pair": 0.0,
+          "holm_p": 0.034324914903833714
+        },
+        "nrmse": {
+          "paired_effect": 0.022508614243018133,
+          "ci95": [
+            0.014036090434872762,
+            0.032221420766449294
+          ],
+          "unadjusted_p": 0.000227276606126344,
+          "df": 16.68796572111935,
+          "pairs": 50,
+          "group_sizes": {
+            "4-independent": 10,
+            "4-stiffness": 10,
+            "4-damping": 10,
+            "4-mixed": 10,
+            "4-nonlinear": 10
+          },
+          "better_tied_worse": [
+            42,
+            0,
+            8
+          ],
+          "median_pair": 0.01077486420820142,
+          "holm_p": 0.000454553212252688
+        }
+      }
+    }
+  }
+}
